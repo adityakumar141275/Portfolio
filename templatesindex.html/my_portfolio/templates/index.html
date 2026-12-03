@@ -1,76 +1,110 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
-    <link rel="stylesheet"
-    href="{{ url_for('static', filename='style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aditya Singh - AI and Data Science portfolio">
+    <title>Aditya Singh | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-<header>
-    <h2>My Portfolio</h2>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+    <main class="app-shell">
+        <nav class="topbar" aria-label="Main navigation">
+            <a class="brand" href="#home">Aditya.</a>
+            <div class="nav-links">
+                <a class="active" href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a class="talk-button" href="#contact">Let's talk</a>
+        </nav>
 
-<section id="home" class="hero">
-    <h1> <span>  ADITYA SINGH</span></h1>
-    <h2> Hello,MY name is Aditya, a B.Tech student specializing in Artificial Intelligence and Data Science (AI & DS). I'm passionate about technology, programming, and exploring innovative solutions. I enjoy learning new skills, building creative projects, and turning ideas into reality.</h2>
-    <p>Welcome to my portfolio!</p>
-    <div>70244887266</div>
-</section>
+        <section class="portfolio-card" id="home">
+            <div class="intro-card">
+                <div class="intro-copy">
+                    <p class="eyebrow">AI/Web Developer</p>
+                    <h1>Aditya<br>Singh</h1>
+                    <p class="intro-text">B.Tech student passionate about AI, data science and building useful digital experiences.</p>
+                </div>
+                <div class="social-grid" aria-label="Profile links">
+                    <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+                    <a href="mailto:adityasingh@example.com" aria-label="Email">✉</a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+                    <a href="#contact" aria-label="Portfolio">▱</a>
+                </div>
+                <div class="skill-strip" id="about" aria-label="Skills">
+                    <span>PY</span><span>C</span><span>ML</span><span>Flask</span>
+                    <span>HTML</span><span>CSS</span><span>Java</span><span>SQL</span>
+                </div>
+                <a class="arrow-link" href="#contact" aria-label="Go to contact">↗</a>
+            </div>
 
-<section id="about">
-    <h1>About Me</h1>
-    <p>.</p>Hi! I'm Aditya, a B.Tech student specializing in Artificial Intelligence and Data Science (AI & DS), originally from Patna, Bihar.
+            <div class="showcase">
+                <h2>Building Skills<br>For Future.</h2>
+                <div class="showcase-grid" id="work">
+                    <article class="project-card">
+                        <div class="project-preview ai-preview">
+                            <span>AI</span>
+                            <div class="preview-bars"><i></i><i></i><i></i><i></i></div>
+                        </div>
+                        <div class="project-meta">
+                            <div><small>Featured</small><strong>AI Project</strong></div>
+                            <a href="#contact" aria-label="View AI project">↗</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-preview web-preview">
+                            <div class="browser-window">
+                                <i></i><i></i><i></i>
+                                <div></div>
+                            </div>
+                        </div>
+                        <div class="project-meta">
+                            <div><small>Python</small><strong>Portfolio</strong></div>
+                            <a href="#contact" aria-label="View portfolio project">↗</a>
+                        </div>
+                    </article>
+                    <article class="project-card art-card">
+                        <div class="project-preview art-preview">
+                            <div class="orb"></div>
+                            <div class="orb small"></div>
+                        </div>
+                        <div class="project-meta">
+                            <div><small>Creative</small><strong>3D Art</strong></div>
+                            <a href="#contact" aria-label="View creative project">↗</a>
+                        </div>
+                    </article>
+                </div>
 
-I'm passionate about programming, technology, and web development. I enjoy learning new technologies, solving problems, and creating innovative projects.
+                <div class="contact-panel" id="contact">
+                    <div>
+                        <p class="eyebrow">Start a conversation</p>
+                        <h3>Have a project in mind?</h3>
+                    </div>
+                    <form action="/contact" method="POST">
+                        <input name="name" placeholder="Your name" required>
+                        <input name="email" type="email" placeholder="Your email" required>
+                        <textarea name="message" placeholder="Tell me about your project" required></textarea>
+                        <button type="submit">Send message <span>↗</span></button>
+                    </form>
+                </div>
+            </div>
+        </section>
 
-I have knowledge of Python, HTML, CSS, Flask, and Java, and I'm always eager to improve my technical skills.
-
-Apart from academics and coding, I love playing cricket and football. Sports help me stay active, develop teamwork, and maintain a positive mindset.
-
-My goal is to become a skilled developer and use technology to create meaningful solutions.
-
-"Keep learning, keep growing, and never stop chasing your dreams!"
-</section>
-
-<section id="skills">
-    <h1>My Skills</h1>
-    <div class="skills">
-        <div>Python</div>
-        <div>HTML</div>
-        <div>CSS</div>
-        <div>DSA</div>
-        <div>java</div>
-        <div>SQL</div>
-    </div>
-</section>
-
-<section id="projects">
-    <h1>My Projects</h1>
-    <div class="project">
-        <h2>Portfolio Website</h2>
-        <p>Created using Python and Flask.</p>
-    </div>
-</section>
-
-<section id="contact">
-    <h1>Contact Me</h1>
-    <form action="/contact" method="POST">
-        <input name="name" placeholder=" your name" required>
-        <input name="email" type="email"
-        placeholder="Your Email" required>
-        <textarea name="message"
-        placeholder="Your Message" required></textarea>
-        <button type="submit">Send Message</button>
-    </form>
-</section>
-
-<footer> ADITYA SINGH</footer>
+        <footer>
+            <a class="brand footer-brand" href="#home">Aditya.</a>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p>© 2026 Aditya Singh</p>
+        </footer>
+    </main>
 </body>
 </html>
