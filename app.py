@@ -21,6 +21,8 @@ def contact():
 
     if not name or not email or not message:
         return "Please fill all fields", 400
+    if "@" not in email or "." not in email.rsplit("@", 1)[-1]:
+        return "Please enter a valid email address", 400
 
     whatsapp_number = "917024887266"
     whatsapp_message = f"""
