@@ -279,11 +279,6 @@ a { color: inherit; text-decoration: none; }
     transition: transform .25s ease;
 }
 .gallery-image:hover img { transform: scale(1.04); }
-.gallery-image.gallery-bio img {
-    object-fit: contain;
-    background: #f7f7f7;
-}
-
 .contact-panel {
     margin-top: 14px;
     display: grid;
