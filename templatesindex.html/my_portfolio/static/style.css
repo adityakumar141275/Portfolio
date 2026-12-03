@@ -106,14 +106,24 @@ a { color: inherit; text-decoration: none; }
     left: 24px;
     bottom: 24px;
     width: 162px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px 8px;
     color: #bfc4c8;
     font-size: 10px;
     text-align: center;
 }
-.skill-strip span { height: 22px; display: grid; place-items: center; }
+.skill-strip p {
+    margin: 0 0 10px;
+    color: #e3e6e8;
+    font-family: "Manrope", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+}
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+.skill-list span { height: 22px; display: grid; place-items: center; }
 .arrow-link, .project-meta a {
     position: absolute;
     width: 34px;
