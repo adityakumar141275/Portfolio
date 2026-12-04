@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://www.linkedin.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
     <main class="app-shell">
@@ -97,11 +97,11 @@
                         <h3 id="gallery-title">ITS ME..</h3>
                     </div>
                     <div class="gallery-grid">
-                        <a class="gallery-image" href="{{ url_for('static', filename='lake-photo.jpeg') }}" target="_blank" rel="noreferrer">
-                            <img src="{{ url_for('static', filename='lake-photo.jpeg') }}" alt="Aditya sitting in a boat beside a lake" loading="lazy">
+                        <a class="gallery-image" href="/static/lake-photo.jpeg" target="_blank" rel="noreferrer">
+                            <img src="/static/lake-photo.jpeg" alt="Aditya sitting in a boat beside a lake" loading="lazy">
                         </a>
-                        <a class="gallery-image" href="{{ url_for('static', filename='mirror-photo.jpeg') }}" target="_blank" rel="noreferrer">
-                            <img src="{{ url_for('static', filename='mirror-photo.jpeg') }}" alt="Aditya taking a mirror selfie" loading="lazy">
+                        <a class="gallery-image" href="/static/mirror-photo.jpeg" target="_blank" rel="noreferrer">
+                            <img src="/static/mirror-photo.jpeg" alt="Aditya taking a mirror selfie" loading="lazy">
                         </a>
                     </div>
                 </section>

@@ -3,7 +3,7 @@ from urllib.parse import quote
 
 app = Flask(
     __name__,
-    template_folder="templatesindex.html/my_portfolio/templates",
+    template_folder="templatesindex.html/my_portfolio",
     static_folder="templatesindex.html/my_portfolio/static",
 )
 

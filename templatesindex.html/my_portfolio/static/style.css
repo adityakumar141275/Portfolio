@@ -102,13 +102,11 @@ a { color: inherit; text-decoration: none; }
 }
 .social-grid a:hover { background: var(--accent); color: #202327; transform: translateY(-2px); }
 .skill-strip {
-    position: absolute;
-    left: 24px;
-    bottom: 24px;
-    width: 162px;
+    width: 100%;
+    margin-top: 20px;
     color: #bfc4c8;
     font-size: 10px;
-    text-align: center;
+    text-align: left;
 }
 .skill-strip p {
     margin: 0 0 10px;
@@ -119,11 +117,13 @@ a { color: inherit; text-decoration: none; }
     text-align: left;
 }
 .skill-list {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 16px;
+    row-gap: 8px;
 }
-.skill-list span { height: 22px; display: grid; place-items: center; }
+.skill-list span { min-height: 22px; display: grid; place-items: center; }
 .arrow-link, .project-meta a {
     position: absolute;
     width: 34px;
@@ -352,7 +352,6 @@ footer p { justify-self: end; color: var(--muted); font-size: 11px; }
     .intro-copy h1 { font-size: 34px; }
     .social-grid { position: absolute; right: 18px; top: 18px; margin: 0; grid-template-columns: repeat(2, 48px); }
     .social-grid a { height: 48px; }
-    .skill-strip { width: 240px; }
     .showcase h2 { height: 100px; font-size: 24px; padding: 0 12px; column-gap: 6px; }
     .showcase-grid { grid-template-columns: 1fr; }
     .art-card { display: block; }
